@@ -1,0 +1,33 @@
+{
+  "project": "internship-tracker",
+  "date_utc": "2026-12-04",
+  "executed_at_utc": "2026-12-04T20:48:42.534905+00:00",
+  "data_kind": "fictional/synthetic",
+  "execution_method": "Python script",
+  "seed": 20261204,
+  "input": {
+    "company": "Fictional Company 2026-12-04",
+    "role": "Data Intern",
+    "status": "Offer",
+    "deadline": "2027-03-01"
+  },
+  "output": {
+    "applications": [
+      {
+        "id": 1,
+        "company": "Fictional Company 2026-12-04",
+        "role": "Data Intern",
+        "status": "Offer",
+        "deadline": "2027-03-01"
+      }
+    ],
+    "counts": {
+      "Saved": 0,
+      "Applied": 0,
+      "Interview": 0,
+      "Offer": 1,
+      "Closed": 0
+    }
+  },
+  "completed": true
+}
