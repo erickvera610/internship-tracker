@@ -1,0 +1,33 @@
+{
+  "project": "internship-tracker",
+  "date_utc": "2026-12-11",
+  "executed_at_utc": "2026-12-11T05:50:54.031605+00:00",
+  "data_kind": "fictional/synthetic",
+  "execution_method": "Python script",
+  "seed": 20261211,
+  "input": {
+    "company": "Fictional Company 2026-12-11",
+    "role": "ML Intern",
+    "status": "Applied",
+    "deadline": "2027-03-04"
+  },
+  "output": {
+    "applications": [
+      {
+        "id": 1,
+        "company": "Fictional Company 2026-12-11",
+        "role": "ML Intern",
+        "status": "Applied",
+        "deadline": "2027-03-04"
+      }
+    ],
+    "counts": {
+      "Saved": 0,
+      "Applied": 1,
+      "Interview": 0,
+      "Offer": 0,
+      "Closed": 0
+    }
+  },
+  "completed": true
+}
