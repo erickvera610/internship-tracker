@@ -1,0 +1,33 @@
+{
+  "project": "internship-tracker",
+  "date_utc": "2026-12-26",
+  "executed_at_utc": "2026-12-26T17:39:36.780771+00:00",
+  "data_kind": "fictional/synthetic",
+  "execution_method": "Python script",
+  "seed": 20261226,
+  "input": {
+    "company": "Fictional Company 2026-12-26",
+    "role": "Software Intern",
+    "status": "Saved",
+    "deadline": "2027-03-14"
+  },
+  "output": {
+    "applications": [
+      {
+        "id": 1,
+        "company": "Fictional Company 2026-12-26",
+        "role": "Software Intern",
+        "status": "Saved",
+        "deadline": "2027-03-14"
+      }
+    ],
+    "counts": {
+      "Saved": 1,
+      "Applied": 0,
+      "Interview": 0,
+      "Offer": 0,
+      "Closed": 0
+    }
+  },
+  "completed": true
+}
